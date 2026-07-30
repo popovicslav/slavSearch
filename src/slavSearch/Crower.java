@@ -12,5 +12,4 @@ public class Crower {
 		this.url = url;
 	}
 	
-	
 }
